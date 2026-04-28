@@ -1,0 +1,116 @@
+package api.POJO.UpdatePartsOrder;
+
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+import lombok.*;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@ToString
+@JsonIgnoreProperties
+public class PosOrderItem {
+    public String id;
+    public String createdBy;
+    public String updatedBy;
+    public String materialCategoryId;
+    public String materialCategoryName;
+    public String matId;
+    public String isActive;
+    public Object isManageInventory;
+    public int orderQty;
+    public int avblStockQty;
+    public int finalOrderQty;
+    public String orderId;
+    public String orderNum;
+    public String itemStatus;
+    public String itemVendorStatus;
+    public Object posOrder;
+    public String matCode;
+    public String matName;
+    public Object optionId;
+    public Object matOptionName;
+    public Object quantityPerUom;
+    public String unitPrice;
+    public String maxRetailPrice;
+    public Object purchaseDiscount;
+    public Object margin;
+    public Object taxPercent;
+    public Object taxAmt;
+    public String discount;
+    public Object discountAmt;
+    public String totalPrice;
+    public String companyBranchId;
+    public String tax1Id;
+    public int tax1Amt;
+    public String tax2Id;
+    public int tax2Amt;
+    public Object tax3Id;
+    public int tax3Amt;
+    public Object surcharge1Id;
+    public int surcharge1Amt;
+    public Object surcharge2Id;
+    public int surcharge2Amt;
+    public Object surcharge3Id;
+    public int surcharge3Amt;
+    public Object dispatchDt;
+    public Object dispatchTime;
+    public Object dispatchVehicle;
+    public Object dispatchVehicleNum;
+    public String isSpAfterDisc;
+    public String btobCustomerId;
+    public Object itemDlvyDt;
+    public Object cancelComments;
+    public String kpartNum;
+    public String orderType;
+    public Object vehicleNumber;
+    public Object jobCardNumber;
+    public Object btocCustomerId;
+    public Object customerVehicleId;
+    public Object jobCardId;
+    public String vehMake;
+    public Object vehModel;
+    public String prdBrand;
+    public String hsnCode;
+    public String orderEnqNum;
+    public String assignedToId;
+    public String assignedToName;
+    public Object vehicleVariant;
+    public Object vehicleId;
+    public Object matGenericId;
+    public String materialType;
+    public Object etaDate;
+    public Object vendorId;
+    public Object vendorName;
+    public Object fuelType;
+    public Object vehicleDetails;
+    public Object isOffers;
+    public String soItemId;
+    public Object vinNum;
+    public Object materialPackageId;
+    public Object isMatPackage;
+    public Object materialPackageQty;
+    public String materialUOM;
+    public String customerCode;
+    public String regionCode;
+    public Object remarks;
+    public String customerKCategory;
+    public String customerCategoryName;
+    public String maxDiscount;
+    public String vehSegment;
+    public Object rackNumber;
+    public Object warehouseId;
+    public Object stockMatId;
+    public Object promoCode;
+    public Object promoDiscountAmount;
+    public Object promoDiscountPercent;
+    public Object turnOverDiscount;
+    public Object cashDiscount;
+    public Object materialKcategoryName;
+    public Object etaRemarks;
+    public String parentCompanyBranchId;
+    public String orderDt;
+    public String materialSubCategoryName;
+    public String materialSubCategoryId;
+    public Object isMaterialAvailable;
+}
